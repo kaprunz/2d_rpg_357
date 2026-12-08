@@ -12,12 +12,24 @@ public class MapManager : MonoBehaviour
     private Tilemap theMap;
     public Tilemap TheMap { get { return theMap; } }
 
+    [SerializeField]
+    private GameObject playerPrefab;
+
+    [SerializeField]
+    private AreaExit[] areaExits;
+    public AreaExit[] AreaExits { get { return areaExits; } }
+
     public static MapManager instance;
 
     private void Awake()
     {
         instance = this;
-        player = FindPlayer();
+        if (Settings.isNewGame)
+            GeneratePlayer();
+        else
+            player = FindPlayer();
+        if (Settings.isWarping)
+            MovePlayerToSpawnPoint();
     }
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
@@ -35,5 +47,20 @@ public class MapManager : MonoBehaviour
     public Player FindPlayer()
     {
         return FindAnyObjectByType<Player>(); // only usable in small game might cause performance issue with bigger game
+    }
+
+    private void GeneratePlayer()
+    {
+        GameObject playerObj = Instantiate(playerPrefab);
+        player = playerObj.GetComponent<Player>();
+
+        Settings.isNewGame = false;
+    }
+
+    private void MovePlayerToSpawnPoint()
+    {
+        int id = Settings.enterPointId;
+        player.transform.position = areaExits[id].SpawnPoint.transform.position;
+        Settings.isWarping = false;
     }
 }
