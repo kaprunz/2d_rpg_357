@@ -11,6 +11,7 @@ GameObject:
   - component: {fileID: 4732405446596323373}
   - component: {fileID: 1870070976244547574}
   - component: {fileID: 4893067883451183890}
+  - component: {fileID: 719702831220897387}
   m_Layer: 0
   m_Name: GameManager
   m_TagString: Untagged
@@ -107,3 +108,17 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::CameraController
   cam: {fileID: 0}
   target: {fileID: 0}
+--- !u!114 &719702831220897387
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8784599437533531241}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 04b16ed2172a3f84b95c92d02f3c7b63, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::MapManager
+  player: {fileID: 0}
+  theMap: {fileID: 0}

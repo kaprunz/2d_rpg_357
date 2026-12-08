@@ -9907,11 +9907,6 @@ Tilemap:
     e31: 0
     e32: 0
     e33: 1
---- !u!4 &1860460728 stripped
-Transform:
-  m_CorrespondingSourceObject: {fileID: 9176756417500162525, guid: ae7a91e41662aa046b5854794615d225, type: 3}
-  m_PrefabInstance: {fileID: 3843204029601150260}
-  m_PrefabAsset: {fileID: 0}
 --- !u!1001 &171543085760600716
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -9920,6 +9915,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 719702831220897387, guid: 167f072e4f760ae409deb45d4aa31e5f, type: 3}
+      propertyPath: theMap
+      value: 
+      objectReference: {fileID: 356713943}
     - target: {fileID: 1870070976244547574, guid: 167f072e4f760ae409deb45d4aa31e5f, type: 3}
       propertyPath: m_Color.a
       value: 0.18431373
@@ -9968,10 +9967,6 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
-    - target: {fileID: 4893067883451183890, guid: 167f072e4f760ae409deb45d4aa31e5f, type: 3}
-      propertyPath: target
-      value: 
-      objectReference: {fileID: 1860460728}
     - target: {fileID: 8784599437533531241, guid: 167f072e4f760ae409deb45d4aa31e5f, type: 3}
       propertyPath: m_Name
       value: GameManager
